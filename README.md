@@ -17,7 +17,7 @@
 
 I am a Data Scientist and ML Engineer with over 6 years of experience specializing in GenAI integration, MLOps, and scalable backend infrastructure. I bridge the gap between advanced machine learning models and robust software engineering to deliver production-ready APIs and drive product innovation.
 
-- 🔭 Currently working as a **Data Scientist** at **Newton School**, designing CoT-compatible reinforced agents and LLM-integrated developer tools.
+- 🔭 Currently working as a **Data Scientist** at **Incanus Technologes @ NST**, designing CoT-compatible reinforced agents and LLM-integrated developer tools.
 - 🚀 Expert in building secure, containerized sandbox environments (Docker, Kubernetes) supporting high-throughput parallel deployments.
 - 🧠 Co-authored an accepted IEEE paper on Physics-Informed Forecasting (**KAT-PatchTST**).
 - 🎓 Pursuing an ePGD in **Data Science and AI** at **IIT Bombay** (2025-2027) & hold a Bachelor of Computing in Computational Data Science from the **University of Sydney**.
