@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Ashwin Tewary 👋</h1>
   <h3>Data Scientist & ML Engineer | GenAI & MLOps Specialist</h3>
-  <p><i>Architecting RAG-based agentic systems, scalable backend infrastructure, and LLM-backed developer tools.</i></p>
+  <p><i>Architecting agentic systems, scalable ML infrastructure and evaluation frameworks, and LLM-backed developer tools.</i></p>
   
   <a href="mailto:public.ashwin.tewary@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
